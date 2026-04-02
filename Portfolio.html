@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Артур Макаров - Химический инженер</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>Артур Макаров</h1>
+            <p>Студент технолог | Казань | <a href="#my-contacts">Контакты</a></p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="about-section">
+            <h2>О себе</h2>
+            <div class="about-flex">
+                <div class="photo-card">
+                    <img src="images/image.jpg" alt="Фото Артура Макарова">
+                    <div class="photo-overlay">Студент</div>
+                </div>
+                <div class="about-text">
+                    <p>Я <b>Студент технолог</b> из Казани, Учусь в <i>КНИТУ</i>  на <em>Институте Полимеров</em>, сейчас нахожусь на 3 курсе.</p>
+                    <p>В <u>2023–2026 годах</u> Паралельно с основным обучением, получаю доп образованеи в области  <mark>IT технологии</mark> В качестве <small>проф. переподготовки.</small>.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <h2>Навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Навык 1:</h3>
+                    <ol>
+                        <li>Описание навыка 1</li>
+                        <li>Описание навыка 1</li>
+                        <li>Описание навыка 1</li>
+                        <li>Описание навыка 1</li>
+                    </ol>
+                </div>
+                <div class="skill-card span-2">
+                    <h3>Навык 2:</h3>
+                    <dl>
+                        <dt>Описание навыка 2</dt>
+                        <dd>Под Описание навыка 2</dd>
+                        <dt>Описание навыка 2</dt>
+                        <dd>Под Описание навыка 2</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Хобби</h2>
+            <ul>
+                <li>Компьютерные игры</li>
+                <li>Программирование (Java, Python)</li>
+                <li>Игра на гитаре</li>
+                <li>Чтение книг</li>
+                <li>Рисование</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Проекты</h2>
+            <p><a href="https://github.com/Noting010/3_Curse" target="_blank">1 проект</a> — Описание проекта 1.</p>
+            <p><a href="https://github.com/Noting010/3_Curse" target="_blank">2 проект</a> — Описание проекта 2.</p>
+            <p><a href="https://github.com/Noting010/3_Curse" target="_blank">3 проект</a> — Описание проекта 3.</p>
+        </section>
+
+           
+        
+        <section id="projects" class="projects grid-card">
+            <h2> Мои проекты</h2>
+            
+            <form id="add-project-form">
+                <input type="text" id="title" placeholder="Название проекта" required minlength="3">
+                <input type="text" id="tech" placeholder="технологии через запятую" required>
+                <textarea id="description" placeholder="Краткое описание проекта" required ></textarea>
+                <input type="text" id="price" placeholder="Цена" required>
+                <button type="submit">+ Добавить проект</button>
+            </form>
+            
+            <div id="projects-list"></div>
+        </section>
+
+    <script src="addProjects.js"></script>
+
+        <section class="contacts-form">
+            <h2 class="section-header">Связаться со мной</h2>
+            <form id="contact-form" class="contact-form">
+                <fieldset class="contact-form_fieldset">
+                    <div class="field">
+                        <label for="user-name">Как к вам обращаться?</label>
+                        <input type="text" id="user-name" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="field">
+                        <label for="user-email">Email:</label>
+                        <input type="email" id="user-email" name="email" placeholder="example@mail.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="user-phone">Телефон:</label>
+                        <input type="tel" id="user-phone" name="phone" placeholder="(Не обязательно)">
+                    </div>
+                    <div class="field">
+                        <label for="user-message">Сообщение:</label>
+                        <textarea id="user-message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit">Отправить</button>
+                </fieldset>
+                <div class="contact-form_sending-result"></div>
+            </form>
+        </section>
+
+    <script src="SendForm.js"></script>
+
+        
+            <div class="container">
+        <header>
+            <h1>Динамическая галерея</h1>
+            <div class="stats">
+                <span id="total-likes">Лайков: <strong>0</strong></span>
+                <span id="total-cards">Карточек: <strong>0</strong></span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Форма добавления -->
+            <section class="add-section">
+                <h2>Добавить карточку</h2>
+                <form id="add-card-form">
+                    <input type="text" id="card-title" placeholder="Название" required>
+                    <input type="url" id="card-image" placeholder="URL изображения" required>
+                    <button type="submit">Добавить</button>
+                </form>
+            </section>
+
+            <!-- Галерея -->
+            <section class="gallery" id="gallery">
+                <p class="empty-message">Карточек пока нет. Добавьте первую!</p>
+            </section>
+        </main>
+    </div>
+
+    <script src="gallery.js"></script>
+
+
+       <section>
+            <h2>Достижения</h2>
+            <table>
+                <caption>Какие то достижения </caption>
+                <thead>
+                    <tr>
+                        
+                        <th rowspan="2">Назване достижения</th>
+                        <th colspan="2">Затраченое время/ресурсы</th>
+                        <th rowspan="2">коментарий</th>
+                    </tr>
+                    <tr>
+                        <th>Время</th>
+                        <th>Ресурсы</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Достижение 1</td>
+                        <td>N1</td>
+                        <td>M2</td>
+                        <td>Описание 1</td>
+                    </tr>
+                    <tr>
+                        <td>Достижение 2</td>
+                        <td>N2</td>
+                        <td>M2</td>
+                        <td>Описание 2</td>
+                    </tr>
+                    <tr>
+                        <td>Достижение 3</td>
+                        <td colspan="2">N3</td>
+                        <td>Описание 3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div id="my-contacts" class="contacts-flex">
+            <h3>Контакты</h3>
+            <p>📧 <a href="mailto:makarow2018@inbox.ru">makarow2018@inbox.ru</a></p>
+            <p>📱 <a href="tel:+79872236672">+7 (987) 223-66-72</a></p>
+        </div>
+        <p>&copy; 2026 Артур Макаров. Все права не защищены.</p>
+    </footer>
+</body>
+</html>
