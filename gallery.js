@@ -143,7 +143,6 @@ class GalleryApp {
     }
 }
 
-// 🚀 ИНИЦИАЛИЗАЦИЯ ПРИ ЗАГРУЗКЕ
 document.addEventListener('DOMContentLoaded', () => {
     new GalleryApp();
 });

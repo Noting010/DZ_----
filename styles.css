@@ -251,7 +251,7 @@ input, textarea {
 
 button {
     padding: 0.75rem;
-    background: #ff6beb;
+    background: #a352ff;
     color: white;
     border: none;
     border-radius: 10px;
@@ -261,7 +261,7 @@ button {
 }
 
 button:hover {
-    background: #a352ff;
+    background: #ff6beb;
 }
 
 #projects-list {
@@ -432,7 +432,7 @@ Obratni svaz
 }
 
 .contact-form button {
-    background: #ff6beb;
+    background: #a352ff;
     color: white;
     padding: 1rem 2rem;
     border: none;
@@ -447,7 +447,7 @@ Obratni svaz
 }
 
 .contact-form button:hover {
-    background: #a352ff;
+    background: #ff6beb;
     transform: translateY(-2px);
     box-shadow: 0 8px 25px rgba(165, 82, 255, 0.3);
 }
@@ -539,8 +539,10 @@ Obratni svaz
     box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
 }
 
+
+
 #add-card-form button {
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background: #a352ff;
     color: white;
     border: none;
     padding: 12px 24px;
@@ -553,6 +555,7 @@ Obratni svaz
 
 #add-card-form button:hover {
     transform: translateY(-2px);
+    background: #ff6beb;
 }
 
 .gallery {
@@ -651,17 +654,7 @@ Obratni svaz
 }
 
 
-/* Адаптивность */
-@media (max-width: 768px) {
-    .contacts-form {
-        margin: 1rem;
-        padding: 1.5rem;
-    }
-    
-    .section-header {
-        font-size: 1.5rem;
-    }
-}
+
 
 @media (max-width: 768px) {
     .about-flex {
