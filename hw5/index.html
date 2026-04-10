@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список постов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>📝 Список постов</h1>
+    </div>
+
+    <button class="add-post-btn" id="addPostBtn">➕ Добавить пост</button>
+
+    <div class="search-container">
+        <input type="text" class="search-input" id="searchInput" placeholder="🔍 Поиск по заголовку...">
+    </div>
+
+    <div class="loader" id="loader">Загрузка постов...</div>
+    <div class="error-message" id="errorMessage">
+        ❌ Не удалось загрузить посты
+        <button class="btn btn-primary" id="retryBtn">Повторить</button>
+    </div>
+    <div class="empty-message" id="emptyMessage">📭 Постов пока нет</div>
+
+    <div class="posts-container" id="postsContainer"></div>
+
+    <div class="modal" id="addPostModal">
+        <div class="modal-content">
+            <h3>➕ Добавить новый пост</h3>
+            <form id="addPostForm">
+                <div class="form-group">
+                    <label for="postTitle">Заголовок:</label>
+                    <input type="text" id="postTitle" required maxlength="200">
+                </div>
+                <div class="form-group">
+                    <label for="postBody">Текст:</label>
+                    <input type="text" id="postBody" required maxlength="500">
+                </div>
+                <div class="modal-buttons">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Отмена</button>
+                    <button type="submit" class="btn btn-primary">Добавить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
